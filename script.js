@@ -205,7 +205,7 @@ document.querySelector("#whatsappBtn").onclick = () => {
 
     const destination = WHATSAPP_NUMBER
         ? `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`
-        : `https://wa.me/?text=${message}`;
+        : `https://wa.me/5561992864508?text=${message}`;
 
     window.open(destination, "_blank");
 };
