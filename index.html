@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LCB Aromas — aromatizadores, kits, velas e presentes para deixar sua casa ainda mais acolhedora." />
+  <title>LCB Aromas | Aromas que transformam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">Feito artesanalmente • Perfume, cuidado e aconchego para o seu ambiente</div>
+
+  <header class="header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="LCB Aromas">
+      <span class="brand-monogram">LCB</span>
+      <span class="brand-name">AROMAS</span>
+    </a>
+    <button class="menu-btn" aria-label="Abrir menu">☰</button>
+    <nav class="nav">
+      <a href="#inicio">Início</a><a href="#produtos">Produtos</a><a href="#kits">Kits</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a>
+    </nav>
+    <button class="cart-btn" aria-label="Abrir sacola">Sacola <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">LCB AROMAS</span>
+        <h1>Perfume sua casa.<br><em>Transforme momentos.</em></h1>
+        <p>Aromas, velas e kits preparados com carinho para criar ambientes acolhedores e presentes inesquecíveis.</p>
+        <div class="hero-actions"><a class="btn primary" href="#produtos">Conhecer produtos</a><a class="btn ghost" href="#kits">Ver kits</a></div>
+        <div class="benefits"><span>✦ Produção artesanal</span><span>♡ Ideal para presentear</span><span>⌂ Mais aconchego</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo"><img src="assets/images/produto-01.jpg" alt="Kit LCB Aromas com aromatizador e flores"></div>
+        <div class="floating-note"><strong>Seu ambiente, sua essência.</strong><span>Fragrâncias para todos os momentos.</span></div>
+      </div>
+    </section>
+
+    <section class="intro" id="produtos">
+      <span class="eyebrow">NOSSA COLEÇÃO</span>
+      <h2>Escolha o aroma que combina com você</h2>
+      <p>Conheça opções para perfumar, decorar e presentear.</p>
+      <div class="filters" id="filters"><button class="active" data-filter="todos">Todos</button><button data-filter="kits">Kits</button><button data-filter="aromatizadores">Aromatizadores</button><button data-filter="casa">Casa & banho</button></div>
+    </section>
+
+    <section class="products-grid" id="productGrid"></section>
+
+    <section class="feature" id="kits">
+      <div class="feature-image"><img src="assets/images/produto-05.jpg" alt="Kit com vela e aromatizador LCB Aromas"></div>
+      <div class="feature-copy"><span class="eyebrow">PARA PRESENTEAR</span><h2>Pequenos detalhes,<br>grandes sensações.</h2><p>Monte um momento especial com kits que unem perfume, decoração e cuidado. Uma escolha delicada para aniversários, datas especiais ou para transformar a própria casa.</p><a class="btn primary" href="#produtos">Ver opções</a></div>
+    </section>
+
+    <section class="about" id="sobre">
+      <div><span class="eyebrow">SOBRE A LCB</span><h2>Aromas feitos para criar memórias</h2></div>
+      <p>Na LCB Aromas, cada composição é pensada para tornar o cotidiano mais agradável. Do cuidado com a apresentação aos detalhes dos frascos, nossos produtos unem aroma, beleza e afeto.</p>
+    </section>
+
+    <section class="contact" id="contato">
+      <span class="eyebrow">FALE COM A GENTE</span><h2>Encontrou o seu favorito?</h2><p>Adicione os produtos à sacola e envie seu pedido pelo WhatsApp.</p><button class="btn light" id="openCartBottom">Ver minha sacola</button>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand"><span class="brand-monogram">LCB</span><span class="brand-name">AROMAS</span></div><p>Aromas que transformam seu ambiente.</p><p>© 2026 LCB Aromas</p></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart" id="cart" aria-hidden="true">
+    <div class="cart-head"><div><span class="eyebrow">SEU PEDIDO</span><h3>Minha sacola</h3></div><button id="closeCart" aria-label="Fechar">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer"><div class="cart-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div><button class="btn primary full" id="whatsappBtn">Finalizar pelo WhatsApp</button><small>O pedido será preparado em uma mensagem para você enviar.</small><small>Disponibilidade, fragrâncias, pagamento e entrega são confirmados pelo WhatsApp.</small></div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
