@@ -1,16 +1,16 @@
 const products = [
     { id: 1, name: "Kit Aromatizador com Flor", price: 90, img: "produto-01.jpg", cat: "kits", desc: "Aromatizador decorativo com flores, varetas e apresentação especial." },
     { id: 2, name: "Kit Cuidado Pessoal", price: 60, img: "produto-02.jpg", cat: "casa", desc: "Com bandeja, aromatizador de ambiente, geleia corporal e bucha." },
-    { id: 3, name: "Kit Aroma & Banho", price: 45, img: "produto-03.jpg", cat: "casa", desc: "Uma combinação delicada para perfumar e cuidar." },
-    { id: 4, name: "Rechout + Wax Melts", price: 60, img: "produto-04.jpg", cat: "casa", desc: "Rechout acompanhado de pastilhas aromáticas Wax Melts." },
+    { id: 3, name: "Kit com 3 peças", price: 100, img: "produto-03.jpg", cat: "kits", desc: "Uma combinação delicada para perfumar e cuidar." },
+    
     { id: 5, name: "Kit Vela & Aromatizador", price: 110, img: "produto-05.jpg", cat: "kits", desc: "Vela aromática e aromatizador em uma composição elegante." },
     { id: 6, name: "Kit Aromático", price: 85, img: "produto-06.jpg", cat: "kits", desc: "Kit perfumado para deixar o ambiente ainda mais acolhedor." },
-    { id: 7, name: "Dupla de Aromatizadores", price: 90, img: "produto-07.jpg", cat: "aromatizadores", desc: "Dois frascos decorativos LCB Aromas." },
+    { id: 7, name: "Kit rechout+ Wax mellts", price: 50, img: "produto-07.jpg", cat: "kits", desc: "Dois frascos decorativos LCB Aromas." },
     { id: 8, name: "Kit Aromatizador com Spray", price: 90, img: "produto-08.jpg", cat: "kits", desc: "Aromatizador e spray de ambiente com apresentação decorativa." },
-    { id: 9, name: "Kit com 3 Produtos", price: 25, img: "produto-09.jpg", cat: "casa", desc: "Água perfumada, sais de banho e detalhe decorativo." },
+    { id: 9, name: "Kit com 3 Produtos", price: 85, img: "produto-09.jpg", cat: "casa", desc: "Água perfumada, sais de banho e detalhe decorativo." },
     { id: 10, name: "Kit Rechout", price: 70, img: "produto-10.jpg", cat: "casa", desc: "Rechout com Wax Melts e spray aromático." },
-    { id: 11, name: "Rechout com Wax Melts", price: 50, img: "produto-11.jpg", cat: "casa", desc: "Rechout acompanhado de pastilhas aromáticas." },
-    { id: 12, name: "Kit Completo", price: 115, img: "produto-12.jpg", cat: "kits", desc: "Conjunto completo com frascos decorativos, bandeja e varetas." },
+    
+    
     { id: 13, name: "Aromatizador 130 ml", price: 80, img: "produto-13.jpg", cat: "aromatizadores", desc: "Aromatizador completo de 130 ml com apresentação especial." },
     { id: 14, name: "Kit Premium Completo", price: 120, img: "produto-14.jpg", cat: "kits", desc: "Conjunto completo em vidro decorativo com bandeja e varetas." }
 ];
