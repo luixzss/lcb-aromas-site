@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
     content="LCB Aromas — aromatizadores, kits, velas e presentes para deixar sua casa ainda mais acolhedora." />
-  <title>LCB Aromas | Aromas que transformam</title>
+  <title>LCB Aromas | Edição Especial de Natal</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -16,7 +16,7 @@
 </head>
 
 <body>
-  <div class="topbar">Feito artesanalmente • Perfume, cuidado e aconchego para o seu ambiente</div>
+  <div class="topbar">Especial de Natal • Presentes preparados com carinho pela LCB Aromas</div>
 
   <header class="header" id="inicio">
     <a class="brand" href="#inicio" aria-label="LCB Aromas">
@@ -25,13 +25,38 @@
     </a>
     <button class="menu-btn" aria-label="Abrir menu">☰</button>
     <nav class="nav">
-      <a href="#inicio">Início</a><a href="#produtos">Produtos</a><a href="#kits">Kits</a><a href="#sobre">Sobre</a><a
+      <a href="#inicio">Início</a><a href="#natal">Natal</a><a href="#produtos">Produtos</a><a href="#kits">Kits</a><a href="#sobre">Sobre</a><a
         href="#contato">Contato</a>
     </nav>
     <button class="cart-btn" aria-label="Abrir sacola">Sacola <span id="cartCount">0</span></button>
   </header>
 
   <main>
+    <section class="christmas" id="natal">
+      <div class="christmas-inner">
+        <div class="christmas-heading">
+          <span class="christmas-kicker">✦ EDIÇÃO ESPECIAL ✦</span>
+          <h2>Um Natal cheio de <em>bons aromas.</em></h2>
+          <p>Presentes escolhidos para transformar pequenos gestos em lembranças especiais. Encontre um carinho perfumado para quem você ama.</p>
+          <a class="christmas-link" href="#christmasProducts">Descobrir sugestões <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="christmas-decoration" aria-hidden="true">
+          <span class="christmas-star star-one">✦</span>
+          <span class="christmas-star star-two">✧</span>
+          <span class="christmas-branch">✳</span>
+          <div class="christmas-seal"><span>LCB</span><small>NATAL</small></div>
+        </div>
+      </div>
+      <div class="christmas-products-wrap" id="christmasProducts">
+        <div class="christmas-products-title">
+          <span>ESCOLHAS PARA PRESENTEAR</span>
+          <p>Uma seleção especial da nossa coleção</p>
+        </div>
+        <div class="christmas-products" id="christmasGrid"></div>
+        <p class="christmas-note">Não encontrou o presente ideal? Fale com a gente pelo WhatsApp para consultar outras opções.</p>
+      </div>
+    </section>
+
     <section class="hero">
       <div class="hero-copy">
         <span class="eyebrow">LCB AROMAS</span>
@@ -60,6 +85,8 @@
     </section>
 
     <section class="products-grid" id="productGrid"></section>
+
+
 
     <section class="feature" id="kits">
       <div class="feature-image"><img src="assets/images/produto-05.jpg" alt="Kit com vela e aromatizador LCB Aromas">

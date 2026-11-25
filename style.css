@@ -738,3 +738,163 @@ footer {
         margin: 0
     }
 }
+
+/* Natal LCB Aromas */
+.christmas {
+    position: relative;
+    overflow: hidden;
+    padding: 88px 6vw 92px;
+    color: #f8f1e6;
+    background: #18372d;
+}
+.christmas::before,
+.christmas::after {
+    content: "";
+    position: absolute;
+    width: 320px;
+    height: 320px;
+    border: 1px solid rgba(211, 177, 112, .16);
+    border-radius: 50%;
+    pointer-events: none;
+}
+.christmas::before { top: -210px; left: -120px; }
+.christmas::after { right: -190px; bottom: 160px; width: 420px; height: 420px; }
+.christmas-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 1280px;
+    min-height: 330px;
+    margin: 0 auto 72px;
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    align-items: center;
+    gap: 40px;
+}
+.christmas-heading { max-width: 650px; }
+.christmas-kicker,
+.christmas-products-title > span {
+    color: #d7b879;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .25em;
+}
+.christmas-heading h2 {
+    margin: 20px 0 20px;
+    color: #fff8ec;
+    font-size: clamp(48px, 6vw, 78px);
+    line-height: .94;
+    font-weight: 500;
+}
+.christmas-heading h2 em { color: #d7b879; font-weight: 500; }
+.christmas-heading p {
+    max-width: 530px;
+    color: #d7dfd7;
+    font-size: 13px;
+    line-height: 1.9;
+}
+.christmas-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 22px;
+    padding-bottom: 9px;
+    border-bottom: 1px solid #d7b879;
+    color: #f8f1e6;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+.christmas-link span { color: #d7b879; font-size: 17px; }
+.christmas-decoration {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 300px;
+    border: 1px solid rgba(215, 184, 121, .32);
+    border-radius: 48% 48% 8px 8px;
+    background: radial-gradient(ellipse at center, rgba(215,184,121,.12), transparent 65%);
+}
+.christmas-decoration::before {
+    content: "";
+    position: absolute;
+    inset: 18px;
+    border: 1px solid rgba(215, 184, 121, .18);
+    border-radius: inherit;
+}
+.christmas-seal {
+    width: 150px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #d7b879;
+    border-radius: 50%;
+    color: #f8f1e6;
+    box-shadow: 0 0 0 9px rgba(215,184,121,.06), 0 0 0 18px rgba(215,184,121,.035);
+}
+.christmas-seal span { font: 600 48px 'Cormorant Garamond', serif; line-height: 1; }
+.christmas-seal small { margin-top: 8px; color: #d7b879; font: 600 9px Montserrat, sans-serif; letter-spacing: .32em; }
+.christmas-star { position: absolute; color: #d7b879; }
+.star-one { top: 22%; right: 20%; font-size: 30px; }
+.star-two { bottom: 22%; left: 18%; font-size: 24px; }
+.christmas-branch { position: absolute; right: 17%; bottom: 17%; color: rgba(215,184,121,.75); font-size: 42px; }
+.christmas-products-wrap { position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; }
+.christmas-products-title { margin-bottom: 25px; text-align: center; }
+.christmas-products-title p { margin: 10px 0 0; color: #d7dfd7; font: 500 27px 'Cormorant Garamond', serif; }
+.christmas-products {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+.christmas-card {
+    overflow: hidden;
+    background: #fffaf4;
+    color: var(--ink);
+    border: 1px solid rgba(215,184,121,.45);
+}
+.christmas-card-image { aspect-ratio: 4 / 4.2; overflow: hidden; background: #e9e0d4; }
+.christmas-card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+.christmas-card:hover .christmas-card-image img { transform: scale(1.035); }
+.christmas-card-info { padding: 17px; }
+.christmas-card-tag { color: #98743d; font-size: 9px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.christmas-card h3 { margin: 8px 0; font-size: 23px; line-height: 1.05; }
+.christmas-card-bottom { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 15px; }
+.christmas-card-bottom strong { color: #3d2a1e; font: 700 24px 'Cormorant Garamond', serif; }
+.christmas-add {
+    padding: 10px 11px;
+    border: 0;
+    background: #18372d;
+    color: #fffaf4;
+    cursor: pointer;
+    font: 600 9px Montserrat, sans-serif;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+.christmas-add:hover { background: #285444; }
+.christmas-note { margin: 26px 0 0; color: #d7dfd7; text-align: center; font-size: 11px; line-height: 1.7; }
+@media (max-width: 900px) {
+    .christmas-products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .christmas-inner { grid-template-columns: 1fr .8fr; }
+}
+@media (max-width: 620px) {
+    .christmas { padding: 68px 18px 72px; }
+    .christmas-inner { grid-template-columns: 1fr; gap: 28px; margin-bottom: 55px; }
+    .christmas-heading { text-align: center; margin: 0 auto; }
+    .christmas-heading p { margin-inline: auto; }
+    .christmas-decoration { min-height: 230px; max-width: 360px; width: 100%; margin: 0 auto; }
+    .christmas-seal { width: 125px; height: 125px; }
+    .christmas-seal span { font-size: 40px; }
+    .christmas-products-title p { font-size: 24px; }
+    .christmas-products { gap: 10px; }
+    .christmas-card-info { padding: 12px; }
+    .christmas-card h3 { font-size: 19px; }
+    .christmas-card-bottom { align-items: flex-start; flex-direction: column; }
+    .christmas-add { width: 100%; }
+}
+@media (max-width: 390px) {
+    .christmas-products { grid-template-columns: 1fr; }
+    .christmas-card-image { aspect-ratio: 1 / .9; }
+}

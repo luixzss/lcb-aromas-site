@@ -71,6 +71,39 @@ function render(filter = "todos") {
         .join("");
 }
 
+const christmasGrid = document.querySelector("#christmasGrid");
+const christmasProductIds = [1, 5, 3, 14];
+
+function renderChristmasProducts() {
+    if (!christmasGrid) return;
+    const selected = christmasProductIds
+        .map((id) => products.find((product) => product.id === id))
+        .filter(Boolean);
+
+    christmasGrid.innerHTML = selected.map((product) => `
+        <article class="christmas-card">
+          <div class="christmas-card-image">
+            <img src="assets/images/${product.img}" alt="${product.name}" loading="lazy">
+          </div>
+          <div class="christmas-card-info">
+            <span class="christmas-card-tag">Sugestão para presentear</span>
+            <h3>${product.name}</h3>
+            <div class="christmas-card-bottom">
+              <strong>${money(product.price)}</strong>
+              <button class="christmas-add" type="button" data-christmas-id="${product.id}">Adicionar à sacola</button>
+            </div>
+          </div>
+        </article>
+    `).join("");
+}
+
+if (christmasGrid) {
+    christmasGrid.addEventListener("click", (event) => {
+        const button = event.target.closest("[data-christmas-id]");
+        if (button) add(Number(button.dataset.christmasId));
+    });
+}
+
 function add(id) {
     const product = products.find((p) => p.id === id);
     const found = cart.find((p) => p.id === id);
@@ -211,4 +244,5 @@ document.querySelector("#whatsappBtn").onclick = () => {
 };
 
 render();
+renderChristmasProducts();
 updateCart();
