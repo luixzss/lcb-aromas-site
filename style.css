@@ -6,7 +6,8 @@
     --gold: #b9853d;
     --line: #ddcdbb;
     --ink: #2c201a;
-    --muted: #76675d
+    --muted: #76675d;
+    --header-h: 104px
 }
 
 * {
@@ -34,7 +35,7 @@ body {
 }
 
 .header {
-    height: 88px;
+    height: var(--header-h);
     padding: 0 6vw;
     display: flex;
     align-items: center;
@@ -54,6 +55,12 @@ body {
     flex-direction: column;
     align-items: center;
     line-height: .8
+}
+
+.brand-logo {
+    display: block;
+    height: calc(var(--header-h) - 16px);
+    width: auto
 }
 
 .brand-monogram {
@@ -594,7 +601,7 @@ footer {
     .header.menu-open .nav {
         display: flex;
         position: absolute;
-        top: 88px;
+        top: var(--header-h);
         left: 0;
         right: 0;
         background: var(--paper);
@@ -619,13 +626,12 @@ footer {
         font-size: 9px
     }
 
-    .header {
-        height: 74px;
-        padding: 0 18px
+    :root {
+        --header-h: 84px
     }
 
-    .header.menu-open .nav {
-        top: 74px
+    .header {
+        padding: 0 18px
     }
 
     .cart-btn {
