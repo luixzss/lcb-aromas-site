@@ -2,7 +2,7 @@ const products = [
     { id: 1, name: "Kit Aromatizador com Flor", price: 90, img: "produto-01.jpg", cat: "kits", desc: "Aromatizador decorativo com flores, varetas e apresentação especial." },
     { id: 2, name: "Kit Difusor de 150 ml", price: 110, img: "kit-difusor-de-150ml.jpeg", cat: "kits", desc: "Difusor de 150 ml com arranjo mini e 1 bandeja." },
     { id: 3, name: "Kit Natal", price: 100, img: "kit-natal.jpeg", cat: "kits", desc: "1 difusor, 1 árvore 3D e 1 bandeja. Uma combinação delicada para perfumar e cuidar." },
-    { id: 4, name: "Home Spray", price: 90, img: "home-spray-natal.jpeg", cat: "kits", desc: "Spray aromático para ambiente." },
+    { id: 4, name: "Home Spray", price: 10, img: "home-spray-natal.jpeg", cat: "kits", desc: "Spray aromático para ambiente." },
     { id: 5, name: "Kit Vela & Aromatizador", price: 110, img: "produto-05.jpg", cat: "kits", desc: "Vela aromática e aromatizador em uma composição elegante." },
     { id: 6, name: "Kit Aromático", price: 85, img: "produto-06.jpg", cat: "kits", desc: "Kit perfumado para deixar o ambiente ainda mais acolhedor." },
     { id: 7, name: "Kit rechout+ Wax mellts", price: 50, img: "produto-07.jpg", cat: "kits", desc: "Rechout com Wax Melts." },
